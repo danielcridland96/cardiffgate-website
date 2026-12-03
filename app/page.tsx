@@ -82,7 +82,7 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/spaces" className="btn-primary">
-                View Available Spaces
+                View Available Space
               </Link>
               <Link href="/contact" className="btn-outline">
                 Make an Enquiry
@@ -132,7 +132,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
-              <h2 className="section-heading">Available Spaces</h2>
+              <h2 className="section-heading">Available Space</h2>
               <p className="text-gray-500">From serviced suites to bespoke build-to-suit opportunities.</p>
             </div>
             <Link href="/spaces" className="text-gold-600 font-semibold hover:text-gold-500 transition-colors whitespace-nowrap">

@@ -7,7 +7,7 @@ export default function NotFound() {
         <div className="text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">404</div>
         <h1 className="text-4xl md:text-5xl font-extrabold mb-4">Page not found</h1>
         <p className="text-gray-300 text-lg max-w-xl mx-auto mb-8">
-          The page you&apos;re looking for doesn&apos;t exist. Head back to explore available spaces or get in touch with our team.
+          The page you&apos;re looking for doesn&apos;t exist. Head back to explore available space or get in touch with our team.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Link href="/" className="btn-primary">Back to Home</Link>

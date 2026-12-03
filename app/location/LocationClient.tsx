@@ -193,7 +193,7 @@ export default function LocationClient() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl font-bold text-navy-900 mb-3">Arrange a visit</h2>
           <p className="text-navy-700 mb-6">
-            Come and see Cardiff Gate in person. Our leasing team will be delighted to show you around the park and available spaces.
+            Come and see Cardiff Gate in person. Our leasing team will be delighted to show you around the park and available space.
           </p>
           <Link href="/contact" className="inline-block bg-navy-800 hover:bg-navy-700 text-white font-semibold px-6 py-3 rounded transition-colors">
             Contact Us
