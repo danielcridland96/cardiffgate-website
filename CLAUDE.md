@@ -22,7 +22,7 @@ app/
   page.tsx              # Home page
   not-found.tsx         # Branded 404 page
   sitemap.ts            # Auto-generated sitemap at /sitemap.xml
-  spaces/page.tsx       # Available spaces
+  spaces/page.tsx       # Available Space page (Ashtree Court, Copse Walk, Design & Build)
   occupiers/page.tsx    # Occupier directory
   amenities/page.tsx    # On-site facilities
   location/
@@ -41,11 +41,14 @@ public/
   park-photo2.png       # Secondary park photo
   ashtree-court.jpg     # Ashtree Court space photo
   copse-walk.jpg        # Copse Walk space photo
+  copse-walk-brochure.pdf        # Copse Walk brochure
+  development-sites-brochure.pdf # Design & Build brochure
+
   jll-logo.png          # JLL leasing agent logo
   robots.txt            # Search engine crawl rules
 ```
 
-## Available Spaces
+## Available Space
 
 Currently listed: **Ashtree Court**, **Copse Walk**, **Design & Build**.
 Removed: Laburnum House, Lime Tree Court, Retail Pod Development.

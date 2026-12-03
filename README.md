@@ -35,7 +35,7 @@ app/
   page.tsx              # Home page
   not-found.tsx         # Branded 404 page
   sitemap.ts            # Auto-generated sitemap at /sitemap.xml
-  spaces/page.tsx       # Available spaces (Ashtree Court, Copse Walk, Design & Build)
+  spaces/page.tsx       # Available Space page (Ashtree Court, Copse Walk, Design & Build)
   occupiers/page.tsx    # Occupier directory with logos
   amenities/page.tsx    # On-site facilities
   location/page.tsx     # Interactive map + transport info
