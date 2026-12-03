@@ -35,6 +35,7 @@ const spaces = [
     description:
       'For larger occupiers, Cardiff Gate offers design and build opportunities allowing you to create a purpose-built, bespoke facility tailored to your exact requirements.',
     features: ['Bespoke specification', 'Freehold or leasehold', 'Scalable footprint', 'Landmark campus potential'],
+    brochure: '/development-sites-brochure.pdf',
   },
 ]
 
